@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,715 · **Forks**: 538 · **Open issues**: 2,039 · **Contributors**: 299
+- **Stars**: 8,718 · **Forks**: 538 · **Open issues**: 2,039 · **Contributors**: 299
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 3 | 37 | 6 | 12 | 4 | 46 |
-| last60d | 2026-09-29 | 5 | 84 | 7 | 32 | 4 | 99 |
-| 90d | 2026-08-30 | 7 | 102 | 9 | 39 | 4 | 119 |
-| last180d | 2026-06-01 | 11 | 151 | 10 | 53 | 4 | 176 |
-| 360d | 2025-12-03 | 19 | 199 | 12 | 90 | 6 | 248 |
-| last720d | 2024-12-08 | 42 | 338 | 13 | 236 | 13 | 462 |
+| 30d | 2026-10-30 | 3 | 33 | 6 | 11 | 4 | 46 |
+| last60d | 2026-09-30 | 5 | 83 | 7 | 32 | 4 | 99 |
+| 90d | 2026-08-31 | 7 | 100 | 9 | 39 | 4 | 119 |
+| last180d | 2026-06-02 | 11 | 150 | 10 | 53 | 4 | 176 |
+| 360d | 2025-12-04 | 19 | 198 | 12 | 89 | 6 | 248 |
+| last720d | 2024-12-09 | 42 | 338 | 13 | 235 | 12 | 462 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T06:00:50Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T05:16:45Z._
