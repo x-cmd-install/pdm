@@ -14,14 +14,14 @@ x install pdm
 
 ## Code insight
 
-Total: **38,092** lines of code across **285** files in the top 5 languages.
+Total: **38,284** lines of code across **285** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 36,054 | 783 | 7,119 | 250 |
+| Python | 36,230 | 785 | 7,152 | 250 |
 | Toml | 741 | 17 | 110 | 25 |
 | Sh | 314 | 44 | 65 | 1 |
-| PowerShell | 272 | 80 | 68 | 2 |
+| PowerShell | 274 | 80 | 68 | 2 |
 | Json | 152 | 0 | 0 | 7 |
 
 ## OpenSSF Scorecard
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.29.7` (2026-11-06)
-- **Last commit**: 2026-11-27
+- **Last commit**: 2026-11-30
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 8,718 · **Forks**: 538 · **Open issues**: 2,039 · **Contributors**: 299
+- **Stars**: 8,726 · **Forks**: 538 · **Open issues**: 2,040 · **Contributors**: 300
 
 ## Totals (cumulative)
 
-- **Releases**: 257 · **Merged PRs**: 1399 · **Open PRs**: 14 · **Closed issues**: 2003 · **Open issues**: 36 · **Commits**: 3432
+- **Releases**: 257 · **Merged PRs**: 1402 · **Open PRs**: 12 · **Closed issues**: 2005 · **Open issues**: 35 · **Commits**: 3437
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 3 | 33 | 6 | 11 | 4 | 46 |
-| last60d | 2026-09-30 | 5 | 83 | 7 | 32 | 4 | 99 |
-| 90d | 2026-08-31 | 7 | 100 | 9 | 39 | 4 | 119 |
-| last180d | 2026-06-02 | 11 | 150 | 10 | 53 | 4 | 176 |
-| 360d | 2025-12-04 | 19 | 198 | 12 | 89 | 6 | 248 |
-| last720d | 2024-12-09 | 42 | 338 | 13 | 235 | 12 | 462 |
+| 30d | 2026-10-31 | 2 | 34 | 4 | 12 | 4 | 30 |
+| last60d | 2026-10-01 | 5 | 83 | 5 | 33 | 4 | 99 |
+| 90d | 2026-09-01 | 7 | 101 | 7 | 40 | 4 | 122 |
+| last180d | 2026-06-03 | 11 | 153 | 8 | 54 | 4 | 178 |
+| 360d | 2025-12-05 | 19 | 200 | 10 | 90 | 6 | 250 |
+| last720d | 2024-12-10 | 41 | 340 | 11 | 235 | 12 | 464 |
 
 ## Release assets
 
@@ -80,6 +80,21 @@ Lowest-scoring checks:
 | [pdm-2.29.7-x86_64-unknown-linux-gnu.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.29.7/pdm-2.29.7-x86_64-unknown-linux-gnu.tar.gz) | 21.2 MiB | `native/linux/x64/glibc` |
 | [pdm-2.29.7-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.7/pdm-2.29.7-x86_64-unknown-linux-gnu.tar.gz.sha256) | 109 B | `native/linux/x64/glibc` |
 
+## Distribution status
+
+Reported by **101** distros on [repology.org](https://repology.org/project/pdm). **18** are ✅ on the latest upstream release, **31** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.29.7` | ✅ latest |
+| Debian 14 | `2.29.7` | ✅ latest |
+| Debian 13 | `2.20.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.23.1` | ⚠️ outdated |
+| Arch | `2.29.7` | ✅ latest |
+| Homebrew | `2.29.7` | ✅ latest |
+| Nix unstable | `2.27.0` | ⚠️ outdated |
+| openSUSE Tumbleweed | `2.28.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pdm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +104,4 @@ Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T05:16:45Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T05:52:46Z._
