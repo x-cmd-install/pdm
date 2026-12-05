@@ -1,38 +1,9 @@
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: python-pdm
-  binname: python-pdm
-  visiblename: python-pdm
-  version: 2.29.7
-  origversion: 2.29.7-1
-  status: outdated
-  summary: A modern Python package and dependency manager supporting the latest PEP standards
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: python-pdm
-  binname: python-pdm
-  visiblename: python-pdm
-  version: 2.29.8
-  origversion: 2.29.8-1
-  status: newest
-  summary: A modern Python package and dependency manager supporting the latest PEP standards
-  licenses:
-    - MIT
-- repo: homebrew
-  srcname: pdm
-  visiblename: pdm
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Modern Python package and dependency manager supporting the latest PEP standards
 - repo: wakemeops
   subrepo: dev
   binname: pdm
   visiblename: pdm
-  version: 2.26.6
-  origversion: 2.26.6-1~ops2deb
+  version: 2.29.2
+  origversion: 2.29.2-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -40,40 +11,38 @@
   subrepo: dev
   binname: pdm
   visiblename: pdm
-  version: 2.26.5
-  origversion: 2.26.5-1~ops2deb
+  version: 2.26.4
+  origversion: 2.26.4-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
-- repo: nix_stable_24_05
-  srcname: pdm
+- repo: wakemeops
+  subrepo: dev
+  binname: pdm
   visiblename: pdm
-  version: 2.15.3
-  origversion: null
-  status: outdated
-  summary: A modern Python package and dependency manager supporting the latest PEP standards
+  version: 2.29.1
+  origversion: 2.29.1-1~ops2deb
+  status: legacy
   maintainers:
-    - cpcloud@github
-  licenses:
-    - MIT
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: python-pdm
-  binname: python-pdm
-  visiblename: python-pdm
-  version: 2.29.5
-  origversion: 2.29.5-1
-  status: outdated
-  summary: A modern Python package and dependency manager supporting the latest PEP standards
-  licenses:
-    - MIT
-- repo: homebrew
-  srcname: pdm
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: pdm
   visiblename: pdm
-  version: 2.29.8
-  origversion: null
-  status: newest
-  summary: Modern Python package and dependency manager supporting the latest PEP standards
+  version: 2.26.3
+  origversion: 2.26.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
+- repo: wakemeops
+  subrepo: dev
+  binname: pdm
+  visiblename: pdm
+  version: 2.29.0
+  origversion: 2.29.0-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: alt_p11
   srcname: python3-module-pdm
   binnames:
@@ -89,6 +58,19 @@
     - MIT
   categories:
     - Development/Python3
+- repo: nix_stable_25_11
+  srcname: pdm
+  visiblename: pdm
+  version: 2.26.1
+  origversion: null
+  status: outdated
+  summary: Modern Python package and dependency manager supporting the latest PEP standards
+  maintainers:
+    - cpcloud@github
+    - nixpkgs@natsukium.com
+    - misileminecord@gmail.com
+  licenses:
+    - MIT
 - repo: altsisyphus
   srcname: python3-module-pdm
   binnames:
@@ -120,9 +102,9 @@
   srcname: python-pdm
   binname: python-pdm
   visiblename: python-pdm
-  version: 2.29.7
-  origversion: 2.29.7-1
-  status: outdated
+  version: 2.29.8
+  origversion: 2.29.8-1
+  status: newest
   summary: A modern Python package and dependency manager supporting the latest PEP standards
   licenses:
     - MIT
@@ -259,6 +241,20 @@
     - MIT
   categories:
     - dev-python
+- repo: homebrew
+  srcname: pdm
+  visiblename: pdm
+  version: 2.29.8
+  origversion: null
+  status: newest
+  summary: Modern Python package and dependency manager supporting the latest PEP standards
+- repo: homebrew
+  srcname: pdm
+  visiblename: pdm
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Modern Python package and dependency manager supporting the latest PEP standards
 - repo: kali_rolling
   subrepo: main
   srcname: pdm
@@ -343,6 +339,50 @@
     - MIT
   categories:
     - dev-python
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: python-pdm
+  binname: python-pdm
+  visiblename: python-pdm
+  version: 2.29.5
+  origversion: 2.29.5-1
+  status: outdated
+  summary: A modern Python package and dependency manager supporting the latest PEP standards
+  licenses:
+    - MIT
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: python-pdm
+  binname: python-pdm
+  visiblename: python-pdm
+  version: 2.29.7
+  origversion: 2.29.7-1
+  status: outdated
+  summary: A modern Python package and dependency manager supporting the latest PEP standards
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: python-pdm
+  binname: python-pdm
+  visiblename: python-pdm
+  version: 2.29.8
+  origversion: 2.29.8-1
+  status: newest
+  summary: A modern Python package and dependency manager supporting the latest PEP standards
+  licenses:
+    - MIT
+- repo: nix_stable_24_05
+  srcname: pdm
+  visiblename: pdm
+  version: 2.15.3
+  origversion: null
+  status: outdated
+  summary: A modern Python package and dependency manager supporting the latest PEP standards
+  maintainers:
+    - cpcloud@github
+  licenses:
+    - MIT
 - repo: nix_stable_24_11
   srcname: pdm
   visiblename: pdm
@@ -359,19 +399,6 @@
   srcname: pdm
   visiblename: pdm
   version: 2.24.1
-  origversion: null
-  status: outdated
-  summary: Modern Python package and dependency manager supporting the latest PEP standards
-  maintainers:
-    - cpcloud@github
-    - nixpkgs@natsukium.com
-    - misileminecord@gmail.com
-  licenses:
-    - MIT
-- repo: nix_stable_25_11
-  srcname: pdm
-  visiblename: pdm
-  version: 2.26.1
   origversion: null
   status: outdated
   summary: Modern Python package and dependency manager supporting the latest PEP standards
@@ -561,6 +588,15 @@
     - byang@debian.org
   categories:
     - python
+- repo: wakemeops
+  subrepo: dev
+  binname: pdm
+  visiblename: pdm
+  version: 2.29.3
+  origversion: 2.29.3-1~ops2deb
+  status: legacy
+  maintainers:
+    - ops2deb@upciti.com
 - repo: pypi
   srcname: pdm
   binname: pdm
@@ -758,42 +794,6 @@
   subrepo: dev
   binname: pdm
   visiblename: pdm
-  version: 2.29.3
-  origversion: 2.29.3-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: pdm
-  visiblename: pdm
-  version: 2.29.2
-  origversion: 2.29.2-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: pdm
-  visiblename: pdm
-  version: 2.29.1
-  origversion: 2.29.1-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: pdm
-  visiblename: pdm
-  version: 2.29.0
-  origversion: 2.29.0-1~ops2deb
-  status: legacy
-  maintainers:
-    - ops2deb@upciti.com
-- repo: wakemeops
-  subrepo: dev
-  binname: pdm
-  visiblename: pdm
   version: 2.28.2
   origversion: 2.28.2-1~ops2deb
   status: legacy
@@ -848,8 +848,8 @@
   subrepo: dev
   binname: pdm
   visiblename: pdm
-  version: 2.26.4
-  origversion: 2.26.4-1~ops2deb
+  version: 2.26.6
+  origversion: 2.26.6-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
@@ -857,8 +857,8 @@
   subrepo: dev
   binname: pdm
   visiblename: pdm
-  version: 2.26.3
-  origversion: 2.26.3-1~ops2deb
+  version: 2.26.5
+  origversion: 2.26.5-1~ops2deb
   status: legacy
   maintainers:
     - ops2deb@upciti.com
