@@ -14,11 +14,11 @@ x install pdm
 
 ## 代码洞察
 
-合计: **38,637** 行代码（覆盖前 5 种语言、共 **286** 个文件）。
+合计: **38,805** 行代码（覆盖前 5 种语言、共 **286** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 36,562 | 790 | 7,202 | 251 |
+| Python | 36,730 | 791 | 7,238 | 251 |
 | Toml | 741 | 17 | 110 | 25 |
 | Sh | 326 | 45 | 66 | 1 |
 | PowerShell | 283 | 81 | 69 | 2 |
@@ -43,27 +43,27 @@ x install pdm
 ## 发布
 
 - **最新版本**: `2.29.8` (2026-11-30)
-- **最近提交**: 2026-12-07
+- **最近提交**: 2026-12-11
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 8,821 · **Fork**: 547 · **开放 issue**: 2,040 · **贡献者**: 303
+- **Star**: 8,822 · **Fork**: 549 · **开放 issue**: 2,040 · **贡献者**: 304
 
 ## 累计统计
 
-- **发布数**: 258 · **已合并 PR**: 1409 · **开放 PR**: 14 · **已关闭 issue**: 2008 · **开放 issue**: 32 · **提交数**: 3446
+- **发布数**: 258 · **已合并 PR**: 1414 · **开放 PR**: 10 · **已关闭 issue**: 2010 · **开放 issue**: 30 · **提交数**: 3451
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 26 | 7 | 11 | 1 | 31 |
-| last60d | 2026-10-11 | 6 | 79 | 7 | 28 | 1 | 97 |
-| 90d | 2026-09-11 | 8 | 100 | 9 | 41 | 1 | 120 |
-| last180d | 2026-06-13 | 12 | 157 | 10 | 56 | 1 | 184 |
-| 360d | 2025-12-15 | 20 | 205 | 12 | 92 | 3 | 258 |
-| last720d | 2024-12-20 | 41 | 345 | 13 | 237 | 9 | 463 |
+| 30d | 2026-11-11 | 1 | 31 | 3 | 12 | 0 | 36 |
+| last60d | 2026-10-12 | 6 | 84 | 3 | 29 | 0 | 102 |
+| 90d | 2026-09-12 | 8 | 105 | 5 | 42 | 0 | 125 |
+| last180d | 2026-06-14 | 12 | 162 | 6 | 57 | 0 | 189 |
+| 360d | 2025-12-16 | 20 | 210 | 8 | 92 | 2 | 263 |
+| last720d | 2024-12-21 | 41 | 350 | 9 | 238 | 8 | 468 |
 
 ## Release 资产
 
@@ -80,21 +80,6 @@ x install pdm
 | [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz) | 21.2 MiB | `native/linux/x64/glibc` |
 | [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256) | 109 B | `native/linux/x64/glibc` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/pdm) 上共有 **104** 个发行版报告此项目。**11** 个 ✅ 已是最新上游版本，**39** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.29.7` | ⚠️ outdated |
-| Debian 14 | `2.29.7` | ⚠️ outdated |
-| Debian 13 | `2.20.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.23.1` | ⚠️ outdated |
-| Arch | `2.29.8` | ✅ latest |
-| Homebrew | `2.29.8` | ✅ latest |
-| Nix unstable | `2.27.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.28.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 pdm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pdm` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -104,4 +89,4 @@ pdm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261210.yml` · 2026-12-10T12:41:52Z._
+_数据快照: `data/card/261211.yml` · 2026-12-11T13:24:03Z._

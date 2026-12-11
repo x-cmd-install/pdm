@@ -14,11 +14,11 @@ x install pdm
 
 ## Code insight
 
-Total: **38,637** lines of code across **286** files in the top 5 languages.
+Total: **38,805** lines of code across **286** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 36,562 | 790 | 7,202 | 251 |
+| Python | 36,730 | 791 | 7,238 | 251 |
 | Toml | 741 | 17 | 110 | 25 |
 | Sh | 326 | 45 | 66 | 1 |
 | PowerShell | 283 | 81 | 69 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.29.8` (2026-11-30)
-- **Last commit**: 2026-12-07
+- **Last commit**: 2026-12-11
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 8,821 · **Forks**: 547 · **Open issues**: 2,040 · **Contributors**: 303
+- **Stars**: 8,822 · **Forks**: 549 · **Open issues**: 2,040 · **Contributors**: 304
 
 ## Totals (cumulative)
 
-- **Releases**: 258 · **Merged PRs**: 1409 · **Open PRs**: 14 · **Closed issues**: 2008 · **Open issues**: 32 · **Commits**: 3446
+- **Releases**: 258 · **Merged PRs**: 1414 · **Open PRs**: 10 · **Closed issues**: 2010 · **Open issues**: 30 · **Commits**: 3451
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 26 | 7 | 11 | 1 | 31 |
-| last60d | 2026-10-11 | 6 | 79 | 7 | 28 | 1 | 97 |
-| 90d | 2026-09-11 | 8 | 100 | 9 | 41 | 1 | 120 |
-| last180d | 2026-06-13 | 12 | 157 | 10 | 56 | 1 | 184 |
-| 360d | 2025-12-15 | 20 | 205 | 12 | 92 | 3 | 258 |
-| last720d | 2024-12-20 | 41 | 345 | 13 | 237 | 9 | 463 |
+| 30d | 2026-11-11 | 1 | 31 | 3 | 12 | 0 | 36 |
+| last60d | 2026-10-12 | 6 | 84 | 3 | 29 | 0 | 102 |
+| 90d | 2026-09-12 | 8 | 105 | 5 | 42 | 0 | 125 |
+| last180d | 2026-06-14 | 12 | 162 | 6 | 57 | 0 | 189 |
+| 360d | 2025-12-16 | 20 | 210 | 8 | 92 | 2 | 263 |
+| last720d | 2024-12-21 | 41 | 350 | 9 | 238 | 8 | 468 |
 
 ## Release assets
 
@@ -80,21 +80,6 @@ Lowest-scoring checks:
 | [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz) | 21.2 MiB | `native/linux/x64/glibc` |
 | [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256) | 109 B | `native/linux/x64/glibc` |
 
-## Distribution status
-
-Reported by **104** distros on [repology.org](https://repology.org/project/pdm). **11** are ✅ on the latest upstream release, **39** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.29.7` | ⚠️ outdated |
-| Debian 14 | `2.29.7` | ⚠️ outdated |
-| Debian 13 | `2.20.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.23.1` | ⚠️ outdated |
-| Arch | `2.29.8` | ✅ latest |
-| Homebrew | `2.29.8` | ✅ latest |
-| Nix unstable | `2.27.0` | ⚠️ outdated |
-| openSUSE Tumbleweed | `2.28.0` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pdm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -104,4 +89,4 @@ Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T12:41:51Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T13:24:02Z._
