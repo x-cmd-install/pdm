@@ -14,11 +14,11 @@ x install pdm
 
 ## Code insight
 
-Total: **38,805** lines of code across **286** files in the top 5 languages.
+Total: **39,065** lines of code across **286** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 36,730 | 791 | 7,238 | 251 |
+| Python | 36,990 | 791 | 7,311 | 251 |
 | Toml | 741 | 17 | 110 | 25 |
 | Sh | 326 | 45 | 66 | 1 |
 | PowerShell | 283 | 81 | 69 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.29.8` (2026-11-30)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-14
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 8,823 · **Forks**: 553 · **Open issues**: 2,044 · **Contributors**: 304
+- **Stars**: 8,831 · **Forks**: 554 · **Open issues**: 2,046 · **Contributors**: 306
 
 ## Totals (cumulative)
 
-- **Releases**: 258 · **Merged PRs**: 1414 · **Open PRs**: 17 · **Closed issues**: 2010 · **Open issues**: 34 · **Commits**: 3451
+- **Releases**: 258 · **Merged PRs**: 1420 · **Open PRs**: 10 · **Closed issues**: 2016 · **Open issues**: 30 · **Commits**: 3457
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 1 | 30 | 10 | 11 | 4 | 35 |
-| last60d | 2026-10-14 | 6 | 82 | 10 | 27 | 4 | 89 |
-| 90d | 2026-09-14 | 8 | 105 | 12 | 41 | 4 | 119 |
-| last180d | 2026-06-16 | 12 | 159 | 13 | 57 | 4 | 186 |
-| 360d | 2025-12-18 | 20 | 209 | 15 | 91 | 6 | 257 |
-| last720d | 2024-12-23 | 41 | 350 | 16 | 238 | 11 | 468 |
+| 30d | 2026-11-14 | 1 | 34 | 3 | 15 | 1 | 41 |
+| last60d | 2026-10-15 | 6 | 87 | 3 | 31 | 1 | 95 |
+| 90d | 2026-09-15 | 7 | 109 | 5 | 44 | 1 | 125 |
+| last180d | 2026-06-17 | 12 | 165 | 6 | 62 | 1 | 192 |
+| 360d | 2025-12-19 | 20 | 215 | 8 | 96 | 3 | 263 |
+| last720d | 2024-12-24 | 41 | 356 | 9 | 243 | 8 | 474 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T11:24:24Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T12:08:12Z._
