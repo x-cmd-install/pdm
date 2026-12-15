@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,831 · **Forks**: 554 · **Open issues**: 2,046 · **Contributors**: 306
+- **Stars**: 8,752 · **Forks**: 555 · **Open issues**: 2,046 · **Contributors**: 306
 
 ## Totals (cumulative)
 
-- **Releases**: 258 · **Merged PRs**: 1420 · **Open PRs**: 10 · **Closed issues**: 2016 · **Open issues**: 30 · **Commits**: 3457
+- **Releases**: 258 · **Merged PRs**: 1420 · **Open PRs**: 11 · **Closed issues**: 2016 · **Open issues**: 30 · **Commits**: 3457
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-14 | 1 | 34 | 3 | 15 | 1 | 41 |
-| last60d | 2026-10-15 | 6 | 87 | 3 | 31 | 1 | 95 |
-| 90d | 2026-09-15 | 7 | 109 | 5 | 44 | 1 | 125 |
-| last180d | 2026-06-17 | 12 | 165 | 6 | 62 | 1 | 192 |
-| 360d | 2025-12-19 | 20 | 215 | 8 | 96 | 3 | 263 |
-| last720d | 2024-12-24 | 41 | 356 | 9 | 243 | 8 | 474 |
+| 30d | 2026-11-15 | 1 | 34 | 4 | 15 | 1 | 41 |
+| last60d | 2026-10-16 | 6 | 85 | 4 | 31 | 1 | 95 |
+| 90d | 2026-09-16 | 7 | 109 | 6 | 43 | 1 | 125 |
+| last180d | 2026-06-18 | 12 | 165 | 7 | 61 | 1 | 192 |
+| 360d | 2025-12-20 | 20 | 215 | 9 | 96 | 3 | 263 |
+| last720d | 2024-12-25 | 41 | 356 | 9 | 243 | 8 | 474 |
 
 ## Release assets
 
@@ -80,6 +80,21 @@ Lowest-scoring checks:
 | [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz) | 21.2 MiB | `native/linux/x64/glibc` |
 | [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256) | 109 B | `native/linux/x64/glibc` |
 
+## Distribution status
+
+Reported by **103** distros on [repology.org](https://repology.org/project/pdm). **17** are ✅ on the latest upstream release, **32** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.29.8` | ✅ latest |
+| Debian 14 | `2.29.8` | ✅ latest |
+| Debian 13 | `2.20.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.23.1` | ⚠️ outdated |
+| Arch | `2.29.8` | ✅ latest |
+| Homebrew | `2.29.8` | ✅ latest |
+| Nix unstable | `2.29.8` | ✅ latest |
+| openSUSE Tumbleweed | `2.28.0` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `pdm` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -89,4 +104,4 @@ Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261214.yml` · 2026-12-14T12:08:12Z._
+_Snapshot: `data/card/261215.yml` · 2026-12-15T18:05:29Z._
