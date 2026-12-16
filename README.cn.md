@@ -48,7 +48,7 @@ x install pdm
 
 ## 流行度
 
-- **Star**: 8,752 · **Fork**: 555 · **开放 issue**: 2,046 · **贡献者**: 306
+- **Star**: 8,752 · **Fork**: 554 · **开放 issue**: 2,046 · **贡献者**: 306
 
 ## 累计统计
 
@@ -58,12 +58,12 @@ x install pdm
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 34 | 4 | 15 | 1 | 41 |
-| last60d | 2026-10-16 | 6 | 85 | 4 | 31 | 1 | 95 |
-| 90d | 2026-09-16 | 7 | 109 | 6 | 43 | 1 | 125 |
-| last180d | 2026-06-18 | 12 | 165 | 7 | 61 | 1 | 192 |
-| 360d | 2025-12-20 | 20 | 215 | 9 | 96 | 3 | 263 |
-| last720d | 2024-12-25 | 41 | 356 | 9 | 243 | 8 | 474 |
+| 30d | 2026-11-16 | 1 | 34 | 4 | 14 | 1 | 41 |
+| last60d | 2026-10-17 | 6 | 85 | 4 | 31 | 1 | 95 |
+| 90d | 2026-09-17 | 7 | 108 | 6 | 43 | 1 | 125 |
+| last180d | 2026-06-19 | 12 | 165 | 7 | 61 | 1 | 192 |
+| 360d | 2025-12-21 | 20 | 215 | 9 | 96 | 3 | 263 |
+| last720d | 2024-12-26 | 41 | 355 | 9 | 243 | 7 | 474 |
 
 ## Release 资产
 
@@ -80,21 +80,6 @@ x install pdm
 | [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz) | 21.2 MiB | `native/linux/x64/glibc` |
 | [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256) | 109 B | `native/linux/x64/glibc` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/pdm) 上共有 **103** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**32** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.29.8` | ✅ latest |
-| Debian 14 | `2.29.8` | ✅ latest |
-| Debian 13 | `2.20.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.23.1` | ⚠️ outdated |
-| Arch | `2.29.8` | ✅ latest |
-| Homebrew | `2.29.8` | ✅ latest |
-| Nix unstable | `2.29.8` | ✅ latest |
-| openSUSE Tumbleweed | `2.28.0` | ⚠️ outdated |
-
 ## 改进这些数据
 
 pdm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `pdm` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -104,4 +89,4 @@ pdm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261215.yml` · 2026-12-15T18:05:30Z._
+_数据快照: `data/card/261216.yml` · 2026-12-16T10:55:40Z._
