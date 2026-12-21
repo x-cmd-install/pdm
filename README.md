@@ -14,11 +14,11 @@ x install pdm
 
 ## Code insight
 
-Total: **39,050** lines of code across **284** files in the top 5 languages.
+Total: **39,109** lines of code across **284** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 36,992 | 779 | 7,277 | 250 |
+| Python | 37,051 | 780 | 7,292 | 250 |
 | Toml | 724 | 17 | 106 | 24 |
 | Sh | 326 | 45 | 66 | 1 |
 | PowerShell | 283 | 81 | 69 | 2 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.29.8` (2026-11-30)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-21
 - **Assets in release**: 10
 
 ## Popularity
@@ -52,18 +52,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 258 · **Merged PRs**: 1422 · **Open PRs**: 15 · **Closed issues**: 2017 · **Open issues**: 30 · **Commits**: 3459
+- **Releases**: 258 · **Merged PRs**: 1425 · **Open PRs**: 11 · **Closed issues**: 2018 · **Open issues**: 29 · **Commits**: 3462
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-20 | 1 | 32 | 8 | 14 | 1 | 43 |
-| last60d | 2026-10-21 | 5 | 78 | 8 | 27 | 1 | 97 |
-| 90d | 2026-09-21 | 6 | 109 | 9 | 43 | 1 | 127 |
-| last180d | 2026-06-23 | 12 | 166 | 11 | 62 | 1 | 194 |
-| 360d | 2025-12-25 | 19 | 216 | 13 | 97 | 3 | 265 |
-| last720d | 2024-12-30 | 41 | 356 | 13 | 242 | 7 | 475 |
+| 30d | 2026-11-21 | 1 | 34 | 4 | 15 | 0 | 32 |
+| last60d | 2026-10-22 | 5 | 81 | 4 | 28 | 0 | 84 |
+| 90d | 2026-09-22 | 6 | 111 | 5 | 44 | 0 | 129 |
+| last180d | 2026-06-24 | 11 | 169 | 7 | 63 | 0 | 194 |
+| 360d | 2025-12-26 | 19 | 219 | 9 | 98 | 2 | 267 |
+| last720d | 2024-12-31 | 41 | 357 | 9 | 242 | 6 | 477 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261220.yml` · 2026-12-20T03:25:14Z._
+_Snapshot: `data/card/261221.yml` · 2026-12-21T03:44:36Z._
