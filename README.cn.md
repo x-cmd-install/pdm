@@ -14,11 +14,11 @@ x install pdm
 
 ## 代码洞察
 
-合计: **39,109** 行代码（覆盖前 5 种语言、共 **284** 个文件）。
+合计: **39,745** 行代码（覆盖前 5 种语言、共 **284** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Python | 37,051 | 780 | 7,292 | 250 |
+| Python | 37,687 | 795 | 7,386 | 250 |
 | Toml | 724 | 17 | 106 | 24 |
 | Sh | 326 | 45 | 66 | 1 |
 | PowerShell | 283 | 81 | 69 | 2 |
@@ -42,43 +42,43 @@ x install pdm
 
 ## 发布
 
-- **最新版本**: `2.29.8` (2026-11-30)
-- **最近提交**: 2026-12-21
+- **最新版本**: `2.30.0` (2026-12-22)
+- **最近提交**: 2026-12-22
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 8,751 · **Fork**: 555 · **开放 issue**: 2,047 · **贡献者**: 307
+- **Star**: 8,752 · **Fork**: 559 · **开放 issue**: 2,047 · **贡献者**: 308
 
 ## 累计统计
 
-- **发布数**: 258 · **已合并 PR**: 1425 · **开放 PR**: 11 · **已关闭 issue**: 2018 · **开放 issue**: 29 · **提交数**: 3462
+- **发布数**: 259 · **已合并 PR**: 1429 · **开放 PR**: 10 · **已关闭 issue**: 2018 · **开放 issue**: 29 · **提交数**: 3476
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 34 | 4 | 15 | 0 | 32 |
-| last60d | 2026-10-22 | 5 | 81 | 4 | 28 | 0 | 84 |
-| 90d | 2026-09-22 | 6 | 111 | 5 | 44 | 0 | 129 |
-| last180d | 2026-06-24 | 11 | 169 | 7 | 63 | 0 | 194 |
-| 360d | 2025-12-26 | 19 | 219 | 9 | 98 | 2 | 267 |
-| last720d | 2024-12-31 | 41 | 357 | 9 | 242 | 6 | 477 |
+| 30d | 2026-11-22 | 2 | 35 | 4 | 14 | 0 | 46 |
+| last60d | 2026-10-23 | 6 | 84 | 4 | 28 | 0 | 98 |
+| 90d | 2026-09-23 | 7 | 115 | 5 | 44 | 0 | 143 |
+| last180d | 2026-06-25 | 12 | 173 | 6 | 63 | 0 | 208 |
+| 360d | 2025-12-27 | 20 | 223 | 8 | 98 | 2 | 281 |
+| last720d | 2025-01-01 | 42 | 361 | 8 | 242 | 6 | 489 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [pdm-2.29.8-aarch64-apple-darwin.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-aarch64-apple-darwin.tar.gz) | 15.9 MiB | `native/darwin/arm64` |
-| [pdm-2.29.8-aarch64-apple-darwin.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-aarch64-apple-darwin.tar.gz.sha256) | 105 B | `native/darwin/arm64` |
-| [pdm-2.29.8-aarch64-unknown-linux-gnu.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-aarch64-unknown-linux-gnu.tar.gz) | 17.7 MiB | `native/linux/arm64/glibc` |
-| [pdm-2.29.8-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-aarch64-unknown-linux-gnu.tar.gz.sha256) | 110 B | `native/linux/arm64/glibc` |
-| [pdm-2.29.8-x86_64-apple-darwin.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-apple-darwin.tar.gz) | 16.1 MiB | `native/darwin/x64` |
-| [pdm-2.29.8-x86_64-apple-darwin.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-apple-darwin.tar.gz.sha256) | 104 B | `native/darwin/x64` |
-| [pdm-2.29.8-x86_64-pc-windows-msvc.zip](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-pc-windows-msvc.zip) | 21.0 MiB | `native/win/x64` |
-| [pdm-2.29.8-x86_64-pc-windows-msvc.zip.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-pc-windows-msvc.zip.sha256) | 104 B | `native/win/x64` |
-| [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz) | 21.2 MiB | `native/linux/x64/glibc` |
-| [pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.29.8/pdm-2.29.8-x86_64-unknown-linux-gnu.tar.gz.sha256) | 109 B | `native/linux/x64/glibc` |
+| [pdm-2.30.0-aarch64-apple-darwin.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-aarch64-apple-darwin.tar.gz) | 15.9 MiB | `native/darwin/arm64` |
+| [pdm-2.30.0-aarch64-apple-darwin.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-aarch64-apple-darwin.tar.gz.sha256) | 105 B | `native/darwin/arm64` |
+| [pdm-2.30.0-aarch64-unknown-linux-gnu.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-aarch64-unknown-linux-gnu.tar.gz) | 17.7 MiB | `native/linux/arm64/glibc` |
+| [pdm-2.30.0-aarch64-unknown-linux-gnu.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-aarch64-unknown-linux-gnu.tar.gz.sha256) | 110 B | `native/linux/arm64/glibc` |
+| [pdm-2.30.0-x86_64-apple-darwin.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-apple-darwin.tar.gz) | 16.1 MiB | `native/darwin/x64` |
+| [pdm-2.30.0-x86_64-apple-darwin.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-apple-darwin.tar.gz.sha256) | 104 B | `native/darwin/x64` |
+| [pdm-2.30.0-x86_64-pc-windows-msvc.zip](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-pc-windows-msvc.zip) | 21.0 MiB | `native/win/x64` |
+| [pdm-2.30.0-x86_64-pc-windows-msvc.zip.sha256](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-pc-windows-msvc.zip.sha256) | 104 B | `native/win/x64` |
+| [pdm-2.30.0-x86_64-unknown-linux-gnu.tar.gz](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-unknown-linux-gnu.tar.gz) | 21.2 MiB | `native/linux/x64/glibc` |
+| [pdm-2.30.0-x86_64-unknown-linux-gnu.tar.gz.sha256](https://github.com/pdm-project/pdm/releases/download/2.30.0/pdm-2.30.0-x86_64-unknown-linux-gnu.tar.gz.sha256) | 109 B | `native/linux/x64/glibc` |
 
 ## 改进这些数据
 
@@ -89,4 +89,4 @@ pdm 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261221.yml` · 2026-12-21T03:44:36Z._
+_数据快照: `data/card/261222.yml` · 2026-12-22T05:18:23Z._
