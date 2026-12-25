@@ -24,16 +24,6 @@ Total: **39,798** lines of code across **284** files in the top 5 languages.
 | PowerShell | 283 | 81 | 69 | 2 |
 | Json | 152 | 0 | 0 | 7 |
 
-## OpenSSF Scorecard
-
-Overall score: **4.5 / 10**
-
-Lowest-scoring checks:
-
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
-- **Binary-Artifacts** (0/10) — binaries present in source code
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
-
 ## Source
 
 - **Upstream**: <https://github.com/pdm-project/pdm>
@@ -48,22 +38,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 8,751 · **Forks**: 561 · **Open issues**: 2,047 · **Contributors**: 309
+- **Stars**: 8,751 · **Forks**: 563 · **Open issues**: 2,047 · **Contributors**: 309
 
 ## Totals (cumulative)
 
-- **Releases**: 259 · **Merged PRs**: 1430 · **Open PRs**: 12 · **Closed issues**: 2018 · **Open issues**: 29 · **Commits**: 3478
+- **Releases**: 259 · **Merged PRs**: 1430 · **Open PRs**: 20 · **Closed issues**: 2018 · **Open issues**: 29 · **Commits**: 3478
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 2 | 34 | 6 | 13 | 0 | 48 |
-| last60d | 2026-10-25 | 6 | 81 | 6 | 26 | 0 | 100 |
-| 90d | 2026-09-25 | 7 | 116 | 7 | 44 | 0 | 145 |
-| last180d | 2026-06-27 | 12 | 174 | 8 | 63 | 0 | 210 |
-| 360d | 2025-12-29 | 20 | 224 | 10 | 97 | 2 | 283 |
-| last720d | 2025-01-03 | 42 | 361 | 10 | 240 | 6 | 489 |
+| 30d | 2026-11-25 | 2 | 31 | 14 | 8 | 0 | 48 |
+| last60d | 2026-10-26 | 6 | 80 | 14 | 25 | 0 | 100 |
+| 90d | 2026-09-26 | 7 | 116 | 15 | 44 | 0 | 145 |
+| last180d | 2026-06-28 | 12 | 174 | 16 | 63 | 0 | 210 |
+| 360d | 2025-12-30 | 20 | 224 | 18 | 97 | 2 | 283 |
+| last720d | 2025-01-04 | 42 | 361 | 18 | 240 | 6 | 489 |
 
 ## Release assets
 
@@ -89,4 +79,4 @@ Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T04:41:30Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T04:22:45Z._
