@@ -1,0 +1,192 @@
+about:
+  description: "A modern Python package and dependency manager supporting the latest PEP standards"
+  license: MIT
+  homepage: https://pdm-project.org
+  head: 643e8ce
+  archived: false
+  latestVersion: "2.30.0"
+  latestRelease: "2.30.0"
+  latestPrerelease: "2.19.0a0"
+  collectedAt: 2026-12-25T04:22:20Z
+timeline:
+  created: 2019-12-27
+  lastCommit: 2026-12-24
+  lastVersion: 2026-12-22
+  lastRelease: 2026-12-22
+  lastPrerelease: 2024-09-05
+popularity:
+  star: 8751
+  watcher: 33
+  fork: 563
+  release: 259
+  contributor: 309
+  pullRequest: 1602
+  issue: 2047
+language:
+  Python: 1751013
+  Shell: 18524
+  PowerShell: 12970
+totalBytes: 1782507
+recent:
+  last30d:
+    since: 2026-11-25
+    release: 2
+    mergedPR: 31
+    openPR: 14
+    closedIssue: 8
+    openIssue: 0
+    commit: 48
+  last60d:
+    since: 2026-10-26
+    release: 6
+    mergedPR: 80
+    openPR: 14
+    closedIssue: 25
+    openIssue: 0
+    commit: 100
+  last90d:
+    since: 2026-09-26
+    release: 7
+    mergedPR: 116
+    openPR: 15
+    closedIssue: 44
+    openIssue: 0
+    commit: 145
+  last180d:
+    since: 2026-06-28
+    release: 12
+    mergedPR: 174
+    openPR: 16
+    closedIssue: 63
+    openIssue: 0
+    commit: 210
+  last360d:
+    since: 2025-12-30
+    release: 20
+    mergedPR: 224
+    openPR: 18
+    closedIssue: 97
+    openIssue: 2
+    commit: 283
+  last720d:
+    since: 2025-01-04
+    release: 42
+    mergedPR: 361
+    openPR: 18
+    closedIssue: 240
+    openIssue: 6
+    commit: 489
+total:
+  release: 259
+  mergedPR: 1430
+  openPR: 20
+  closedIssue: 2018
+  openIssue: 29
+  commit: 3478
+---
+path: /home/runner/.x-repo/github.com/pdm-project/pdm
+collectedAt: 2026-12-25T04:22:22Z
+loc:
+  Python:
+    code: 37740
+    comments: 795
+    blanks: 7391
+    files: 250
+  Toml:
+    code: 724
+    comments: 17
+    blanks: 106
+    files: 24
+  Sh:
+    code: 326
+    comments: 45
+    blanks: 66
+    files: 1
+  PowerShell:
+    code: 283
+    comments: 81
+    blanks: 69
+    files: 2
+  Json:
+    code: 152
+    comments: 0
+    blanks: 0
+    files: 7
+  Yaml:
+    code: 124
+    comments: 0
+    blanks: 8
+    files: 2
+  Css:
+    code: 113
+    comments: 1
+    blanks: 16
+    files: 1
+  Bash:
+    code: 78
+    comments: 10
+    blanks: 2
+    files: 1
+  Zsh:
+    code: 78
+    comments: 10
+    blanks: 2
+    files: 1
+  Html:
+    code: 59
+    comments: 0
+    blanks: 1
+    files: 6
+  JavaScript:
+    code: 49
+    comments: 0
+    blanks: 9
+    files: 1
+  Autoconf:
+    code: 26
+    comments: 4
+    blanks: 16
+    files: 2
+  ForgeConfig:
+    code: 18
+    comments: 0
+    blanks: 2
+    files: 1
+  Fish:
+    code: 16
+    comments: 1
+    blanks: 1
+    files: 1
+  Ini:
+    code: 9
+    comments: 3
+    blanks: 2
+    files: 2
+  Svg:
+    code: 3
+    comments: 0
+    blanks: 0
+    files: 1
+  Markdown:
+    code: 0
+    comments: 5063
+    blanks: 3067
+    files: 38
+  ReStructuredText:
+    code: 0
+    comments: 0
+    blanks: 0
+    files: 1
+  Text:
+    code: 0
+    comments: 144
+    blanks: 10
+    files: 7
+total:
+  code: 40697
+  comments: 6277
+  blanks: 10823
+  files: 349
+---
+
+---
