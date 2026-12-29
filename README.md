@@ -14,11 +14,11 @@ x install pdm
 
 ## Code insight
 
-Total: **40,514** lines of code across **286** files in the top 5 languages.
+Total: **40,934** lines of code across **287** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 38,456 | 826 | 7,530 | 252 |
+| Python | 38,876 | 845 | 7,603 | 253 |
 | Toml | 724 | 17 | 106 | 24 |
 | Sh | 326 | 45 | 66 | 1 |
 | PowerShell | 283 | 81 | 69 | 2 |
@@ -33,27 +33,27 @@ Total: **40,514** lines of code across **286** files in the top 5 languages.
 ## Release
 
 - **Latest**: `2.30.0` (2026-12-22)
-- **Last commit**: 2026-12-28
+- **Last commit**: 2026-12-29
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 8,749 · **Forks**: 567 · **Open issues**: 2,047 · **Contributors**: 311
+- **Stars**: 8,749 · **Forks**: 568 · **Open issues**: 2,050 · **Contributors**: 313
 
 ## Totals (cumulative)
 
-- **Releases**: 259 · **Merged PRs**: 1446 · **Open PRs**: 12 · **Closed issues**: 2020 · **Open issues**: 27 · **Commits**: 3495
+- **Releases**: 259 · **Merged PRs**: 1451 · **Open PRs**: 11 · **Closed issues**: 2022 · **Open issues**: 28 · **Commits**: 3507
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 2 | 41 | 6 | 8 | 0 | 52 |
-| last60d | 2026-10-29 | 5 | 84 | 6 | 24 | 0 | 93 |
-| 90d | 2026-09-29 | 7 | 131 | 7 | 44 | 0 | 160 |
-| last180d | 2026-07-01 | 12 | 189 | 8 | 63 | 0 | 227 |
-| 360d | 2026-01-02 | 20 | 238 | 10 | 98 | 1 | 300 |
-| last720d | 2025-01-07 | 42 | 376 | 10 | 239 | 5 | 506 |
+| 30d | 2026-11-29 | 2 | 46 | 5 | 9 | 1 | 64 |
+| last60d | 2026-10-30 | 5 | 85 | 5 | 25 | 1 | 105 |
+| 90d | 2026-09-30 | 7 | 135 | 6 | 46 | 1 | 172 |
+| last180d | 2026-07-02 | 12 | 194 | 7 | 65 | 1 | 239 |
+| 360d | 2026-01-03 | 20 | 243 | 9 | 100 | 2 | 312 |
+| last720d | 2025-01-08 | 42 | 381 | 9 | 241 | 6 | 518 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T04:29:01Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T05:43:37Z._
