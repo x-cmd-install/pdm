@@ -14,11 +14,11 @@ x install pdm
 
 ## Code insight
 
-Total: **41,216** lines of code across **288** files in the top 5 languages.
+Total: **41,229** lines of code across **288** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 39,158 | 845 | 7,660 | 254 |
+| Python | 39,171 | 846 | 7,663 | 254 |
 | Toml | 724 | 17 | 106 | 24 |
 | Sh | 326 | 45 | 66 | 1 |
 | PowerShell | 283 | 81 | 69 | 2 |
@@ -32,7 +32,7 @@ Lowest-scoring checks:
 
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Binary-Artifacts** (0/10) — binaries present in source code
-- **Pinned-Dependencies** (0/10) — dependency not pinned by hash detected -- score normalized to 0
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
 ## Source
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `2.30.1` (2026-12-29)
-- **Last commit**: 2026-12-30
+- **Last commit**: 2026-12-31
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 8,749 · **Forks**: 572 · **Open issues**: 2,050 · **Contributors**: 315
+- **Stars**: 8,749 · **Forks**: 574 · **Open issues**: 2,050 · **Contributors**: 315
 
 ## Totals (cumulative)
 
-- **Releases**: 260 · **Merged PRs**: 1454 · **Open PRs**: 12 · **Closed issues**: 2024 · **Open issues**: 26 · **Commits**: 3511
+- **Releases**: 260 · **Merged PRs**: 1455 · **Open PRs**: 15 · **Closed issues**: 2024 · **Open issues**: 26 · **Commits**: 3513
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-01 | 2 | 45 | 6 | 10 | 0 | 68 |
-| last60d | 2026-11-01 | 5 | 84 | 6 | 26 | 0 | 109 |
-| 90d | 2026-10-02 | 8 | 135 | 7 | 47 | 0 | 176 |
-| last180d | 2026-07-04 | 13 | 197 | 8 | 66 | 0 | 243 |
-| 360d | 2026-01-05 | 21 | 245 | 10 | 100 | 1 | 316 |
-| last720d | 2025-01-10 | 43 | 383 | 10 | 242 | 5 | 522 |
+| 30d | 2026-12-02 | 2 | 45 | 8 | 10 | 0 | 70 |
+| last60d | 2026-11-02 | 5 | 80 | 9 | 26 | 0 | 111 |
+| 90d | 2026-10-03 | 8 | 135 | 10 | 47 | 0 | 178 |
+| last180d | 2026-07-05 | 13 | 198 | 11 | 66 | 0 | 245 |
+| 360d | 2026-01-06 | 21 | 246 | 13 | 100 | 1 | 318 |
+| last720d | 2025-01-11 | 43 | 384 | 13 | 242 | 5 | 523 |
 
 ## Release assets
 
@@ -89,4 +89,4 @@ Install metadata for pdm lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261231.yml` · 2026-12-31T04:49:56Z._
+_Snapshot: `data/card/270101.yml` · 2027-01-01T05:06:11Z._
